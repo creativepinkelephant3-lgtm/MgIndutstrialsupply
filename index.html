@@ -536,91 +536,12 @@
 
 </html>
 
-/* =========================
-   INDUSTRIAL BACKGROUND PRO
-   (PÉGALO AL FINAL DEL STYLE)
-========================= */
-
-/* 1) Fondo industrial global (foto + overlay) */
-html, body { height: 100%; }
-
-body{
-  background: #0b1220 !important;
-  position: relative;
-}
-
-/* Imagen industrial fija */
-body::before{
-  content:"";
-  position: fixed;
-  inset: 0;
-  z-index: -2;
-  background: url("/assets/bg-industrial.jpg") center/cover no-repeat;
-  filter: blur(2px) saturate(1.05) contrast(1.05) brightness(.75);
-  transform: scale(1.03);
-}
-
-/* Overlay corporativo para legibilidad */
-body::after{
-  content:"";
-  position: fixed;
-  inset: 0;
-  z-index: -1;
-  background:
-    radial-gradient(1100px 650px at 10% 0%, rgba(12,36,97,.35), transparent 60%),
-    radial-gradient(1100px 650px at 90% 10%, rgba(0,217,255,.22), transparent 62%),
-    linear-gradient(180deg, rgba(248,250,252,.88), rgba(248,250,252,.92));
-}
-
-/* 2) Reemplaza el patrón de puntitos por “metal/grain” sutil */
-.industrial-pattern{
-  background-image:
-    linear-gradient(180deg, rgba(248,250,252,.70), rgba(248,250,252,.92)),
-    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='260' height='260'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='260' height='260' filter='url(%23n)' opacity='.35'/%3E%3C/svg%3E");
-  background-size: cover, 260px 260px;
-  background-blend-mode: normal, overlay;
-}
-
-/* 3) HERO industrial real (foto + degradado) */
-.gradient-hero{
-  background:
-    linear-gradient(135deg, rgba(248,250,252,.78) 0%, rgba(226,232,240,.92) 55%, rgba(241,245,249,.96) 100%),
-    url("/assets/bg-industrial-hero.jpg") center/cover no-repeat !important;
-  background-blend-mode: overlay;
-}
-
-/* 4) Secciones blancas -> tipo “glass card” pro (sin verse “plano”) */
-#categorias.bg-white,
-section.bg-white{
-  background: rgba(255,255,255,.88) !important;
-  backdrop-filter: blur(10px);
-}
-
-/* Beneficios (gris) más elegante */
-#beneficios.bg-slate-50{
-  background: rgba(248,250,252,.80) !important;
-  backdrop-filter: blur(10px);
-}
-
-/* 5) Navbar y cards más “enterprise” */
-nav.bg-white\/95{
-  background: rgba(255,255,255,.78) !important;
-  border-bottom: 1px solid rgba(15,23,42,.08) !important;
-}
-
-.card-hover{
-  border: 1px solid rgba(15,23,42,.08) !important;
-  box-shadow: 0 18px 45px rgba(2,6,23,.10) !important;
-}
-
-.card-hover:hover{
-  box-shadow: 0 30px 70px rgba(2,6,23,.14) !important;
-}
 
 /* 6) (opcional) Contenedor general con “marco” suave para que se sienta premium */
 .min-h-full > div, .min-h-full{
   position: relative;
 }
+
 
 
 
